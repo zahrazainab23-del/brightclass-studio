@@ -1,0 +1,9 @@
+RENDER DEPLOYMENT SETTINGS
+Service type: Web Service
+Runtime: Node
+Build command: npm install
+Start command: npm start
+Node version: 20 or newer
+The server listens on process.env.PORT.
+
+Before deploying: upload the contents of this folder to a GitHub repository, connect the repository to Render, and deploy. The PWA install prompt requires a secure HTTPS origin (Render provides HTTPS).

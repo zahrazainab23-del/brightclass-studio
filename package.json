@@ -1,0 +1,9 @@
+{
+  "name": "brightclass-studio-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BrightClass Studio installable PWA starter and legacy Windows lesson video maker",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=20"}
+}
